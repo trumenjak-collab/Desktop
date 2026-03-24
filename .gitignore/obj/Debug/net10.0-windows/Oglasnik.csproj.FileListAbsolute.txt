@@ -1,0 +1,17 @@
+C:\Users\vub.ABSVUB\Desktop\trumenjak\desktop_aplikacije\Oglasnik\Oglasnik\bin\Debug\net10.0-windows\Oglasnik.exe
+C:\Users\vub.ABSVUB\Desktop\trumenjak\desktop_aplikacije\Oglasnik\Oglasnik\bin\Debug\net10.0-windows\Oglasnik.deps.json
+C:\Users\vub.ABSVUB\Desktop\trumenjak\desktop_aplikacije\Oglasnik\Oglasnik\bin\Debug\net10.0-windows\Oglasnik.runtimeconfig.json
+C:\Users\vub.ABSVUB\Desktop\trumenjak\desktop_aplikacije\Oglasnik\Oglasnik\bin\Debug\net10.0-windows\Oglasnik.dll
+C:\Users\vub.ABSVUB\Desktop\trumenjak\desktop_aplikacije\Oglasnik\Oglasnik\bin\Debug\net10.0-windows\Oglasnik.pdb
+C:\Users\vub.ABSVUB\Desktop\trumenjak\desktop_aplikacije\Oglasnik\Oglasnik\obj\Debug\net10.0-windows\Oglasnik.Form1.resources
+C:\Users\vub.ABSVUB\Desktop\trumenjak\desktop_aplikacije\Oglasnik\Oglasnik\obj\Debug\net10.0-windows\Oglasnik.csproj.GenerateResource.cache
+C:\Users\vub.ABSVUB\Desktop\trumenjak\desktop_aplikacije\Oglasnik\Oglasnik\obj\Debug\net10.0-windows\Oglasnik.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vub.ABSVUB\Desktop\trumenjak\desktop_aplikacije\Oglasnik\Oglasnik\obj\Debug\net10.0-windows\Oglasnik.AssemblyInfoInputs.cache
+C:\Users\vub.ABSVUB\Desktop\trumenjak\desktop_aplikacije\Oglasnik\Oglasnik\obj\Debug\net10.0-windows\Oglasnik.AssemblyInfo.cs
+C:\Users\vub.ABSVUB\Desktop\trumenjak\desktop_aplikacije\Oglasnik\Oglasnik\obj\Debug\net10.0-windows\Oglasnik.csproj.CoreCompileInputs.cache
+C:\Users\vub.ABSVUB\Desktop\trumenjak\desktop_aplikacije\Oglasnik\Oglasnik\obj\Debug\net10.0-windows\Oglasnik.sourcelink.json
+C:\Users\vub.ABSVUB\Desktop\trumenjak\desktop_aplikacije\Oglasnik\Oglasnik\obj\Debug\net10.0-windows\Oglasnik.dll
+C:\Users\vub.ABSVUB\Desktop\trumenjak\desktop_aplikacije\Oglasnik\Oglasnik\obj\Debug\net10.0-windows\refint\Oglasnik.dll
+C:\Users\vub.ABSVUB\Desktop\trumenjak\desktop_aplikacije\Oglasnik\Oglasnik\obj\Debug\net10.0-windows\Oglasnik.pdb
+C:\Users\vub.ABSVUB\Desktop\trumenjak\desktop_aplikacije\Oglasnik\Oglasnik\obj\Debug\net10.0-windows\Oglasnik.genruntimeconfig.cache
+C:\Users\vub.ABSVUB\Desktop\trumenjak\desktop_aplikacije\Oglasnik\Oglasnik\obj\Debug\net10.0-windows\ref\Oglasnik.dll
