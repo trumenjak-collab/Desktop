@@ -3,9 +3,22 @@
 namespace VrijemeApp {
   public class Vrijeme {
     public Vrijeme() {
+            Thread osvjezavanje = new Thread(OsvjeziPodatke);
+            osvjezavanje.IsBackground = true;
+            osvjezavanje.Start();
       // TODO: rukovanje s iznimkama
-      podaci = DohvatiPodatke();
+      
     }
+        public void OsvjeziPodatke()
+        {
+            while (true)
+            {
+                Thread.Sleep(5000);
+                podaci = DohvatiPodatke();
+                PodaciOsvjezeni?.Invoke(this, new VrijemeArgs());
+                Thread.Sleep(30000);
+            }
+        }
 
     public List<VrijemePodatak> DohvatiPodatke() {
       List<VrijemePodatak> podaci = new List<VrijemePodatak>();
@@ -16,13 +29,15 @@ namespace VrijemeApp {
 
         XmlNodeList gradovi = vrijeme.GetElementsByTagName("Grad");
         foreach (XmlNode grad in gradovi) {
-          podaci.Add(new VrijemePodatak(
-              grad["GradIme"].InnerText,
-              grad["Podatcci"]["Temp"].InnerText,
-              grad["Podatci"]["Vlaga"].InnerText,
-              grad["Podatci"]["Tlak"].InnerText
-          ));
-        }
+                    var ime = grad["GradIme"]?.InnerText ?? string.Empty;
+                    var podaciNode = grad["Podaci"];
+                    var temp = podaciNode?["Temp"]?.InnerText ?? "0";
+                    var vlaga = podaciNode?["Vlaga"]?.InnerText ?? "0";
+                    var tlak = podaciNode?["Tlak"]?.InnerText ?? "0";
+                    podaci.Add(new VrijemePodatak(
+                    ime, temp, vlaga, tlak
+                    ));
+                }
       } catch (Exception) {
         throw new Exception("Došlo je do greške prilikom učitavanja podataka.");
       }
@@ -59,5 +74,7 @@ namespace VrijemeApp {
     }
 
     private List<VrijemePodatak>? podaci;
-  }
+        public delegate void PodaciOsvjezeniDelegate(object sender, VrijemeArgs e);
+        public event PodaciOsvjezeniDelegate? PodaciOsvjezeni;
+    }
 }

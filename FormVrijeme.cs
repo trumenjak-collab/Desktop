@@ -1,18 +1,33 @@
+using Windows.ApplicationModel.VoiceCommands;
+
 namespace VrijemeApp {
   public partial class FormVrijeme : Form {
     Vrijeme? vrijeme;
     public FormVrijeme() {
       InitializeComponent();
-      try {
-        vrijeme = new Vrijeme();
-        OsvjeziListuGradova();
-        PrikaziNajhladnijeGradove();
-        PrikaziNajtoplijeGradove();
-      } catch (Exception e) {
-        MessageBox.Show(e.Message);
-      }
+      vrijeme = new Vrijeme();
+      vrijeme.PodaciOsvjezeni += AzurirajPrikaz;
+   
     }
+   private void updatePodaci(object sender, VrijemeArgs e)
+        {
+            OsvjeziListuGradova();
+            PrikaziNajhladnijeGradove();
+            PrikaziNajtoplijeGradove();
+            //ssInformacijeZadnjeOsvjezenje.Text = e.ZadnjeOsvjezenjePrikaz;
+        }
 
+    private void AzurirajPrikaz(object sender, VrijemeArgs e)
+        {
+            if (InvokeRequired)
+            {
+                BeginInvoke((MethodInvoker)(() => updatePodaci(sender, e)));
+                return; 
+            }
+            updatePodaci(sender, e);    
+        }
+
+      
     private void cbGrad_SelectedIndexChanged(object sender, EventArgs e) {
       var podatak = vrijeme?.DohvatiPodatkeZaGrad(cbGrad.Text);
       PrikaziPodatkeZaGrad(podatak);
