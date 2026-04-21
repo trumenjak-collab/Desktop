@@ -5,13 +5,18 @@ namespace McOrders {
     public FormMain() {
       InitializeComponent();
       ordering = new Ordering();
-      // TODO: registracija metode koja se pokreæe kada se pokrene narudžba
+            // TODO: registracija metode koja se pokreæe kada se pokrene narudžba
+      ordering.OrderStarted += OrderStarted;
       ordering.OrderCompleted += OrderCompleted;
     }
 
     private void OrderStarted(object sender, OrderArgs e) {
-      // TODO: Potrebno je pozvati metodu koja ažurira
-      // aktivne narudžbe
+            // TODO: Potrebno je pozvati metodu koja ažurira
+            // aktivne narudžbe
+            if (InvokeRequired) {
+                BeginInvoke(UpdateActiveOrders);
+            }
+
 
     }
 
@@ -33,11 +38,13 @@ namespace McOrders {
     }
 
     private void btnPommes_Click(object sender, EventArgs e) {
-      // TODO: narudžba pommesa
+            // TODO: narudžba pommesa
+            ordering.AddOrder(new FoodPommes());
     }
 
     private void btnBigMac_Click(object sender, EventArgs e) {
-      // TODO: narudžba bigmaca
+            // TODO: narudžba bigmaca
+            ordering.AddOrder(new FoodBigMac());
     }
 
     private void btnDrink_Click(object sender, EventArgs e) {
