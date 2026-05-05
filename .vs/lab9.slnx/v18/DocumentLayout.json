@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vub.ABSVUB\\Desktop\\trumenjak\\desktop_aplikacije\\lab9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{90374FB3-9C2B-4534-84E2-609B86E968F7}|lab9.csproj|c:\\users\\vub.absvub\\desktop\\trumenjak\\desktop_aplikacije\\lab9\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90374FB3-9C2B-4534-84E2-609B86E968F7}|lab9.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\vub.ABSVUB\\Desktop\\trumenjak\\desktop_aplikacije\\lab9\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\vub.ABSVUB\\Desktop\\trumenjak\\desktop_aplikacije\\lab9\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T09:41:50.777Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
