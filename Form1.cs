@@ -12,9 +12,36 @@ namespace lab9
 {
     public partial class Form1 : Form
     {
+        private Notes notes;
         public Form1()
         {
             InitializeComponent();
+            notes = new Notes();
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            var allNotes = notes.GetAllNotes();
+
+            foreach (Note note in allNotes)
+            {
+                MessageBox.Show($"ID: {note.Id}, Title: {note.Title}, Content: {note.Content}");
+            }
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void tbNote_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
