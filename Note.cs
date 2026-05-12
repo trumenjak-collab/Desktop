@@ -8,15 +8,33 @@ using System.Threading.Tasks;
 
 namespace lab9
 {
-    public partial class Note
+    class Note
     {
+        public Note()
+        {
+
+        }
+        public Note(object id, object content, object name)
+        {
+            Id = (int)id;
+            Content = (string)content;
+            Name = (string)name;
+        }
+
+        public Note(string content, string name)
+        {
+            Content = content;
+            Name = name;
+        }
+
+        public override string ToString()
+        {
+            return Name;
+        }
+
         public int Id { get; set; }
-
-        [StringLength(50)]
-        public string Title { get; set; }
-
-        [Column(TypeName = "text")]
         public string Content { get; set; }
+        public string Name { get; set; }
 
     }
 }
