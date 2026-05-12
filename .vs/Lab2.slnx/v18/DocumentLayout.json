@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vub.ABSVUB\\Desktop\\trumenjak\\desktop_aplikacije\\Lab2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F319D487-73D8-7112-8F5F-41EC036A539B}|Lab2\\Lab2.csproj|c:\\users\\vub.absvub\\desktop\\trumenjak\\desktop_aplikacije\\lab2\\lab2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F319D487-73D8-7112-8F5F-41EC036A539B}|Lab2\\Lab2.csproj|solutionrelative:lab2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F319D487-73D8-7112-8F5F-41EC036A539B}|Lab2\\Lab2.csproj|c:\\users\\vub.absvub\\desktop\\trumenjak\\desktop_aplikacije\\lab2\\lab2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F319D487-73D8-7112-8F5F-41EC036A539B}|Lab2\\Lab2.csproj|solutionrelative:lab2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F319D487-73D8-7112-8F5F-41EC036A539B}|Lab2\\Lab2.csproj|c:\\users\\vub.absvub\\desktop\\trumenjak\\desktop_aplikacije\\lab2\\lab2\\pomodoro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F319D487-73D8-7112-8F5F-41EC036A539B}|Lab2\\Lab2.csproj|solutionrelative:lab2\\pomodoro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A032645-67CA-4CCF-A160-865F3954DF25}|Lab2\\Lab2.csproj|C:\\Users\\vub.ABSVUB\\Desktop\\trumenjak\\desktop_aplikacije\\Lab2\\lab2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5A032645-67CA-4CCF-A160-865F3954DF25}|Lab2\\Lab2.csproj|solutionrelative:lab2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pomodoro.cs",
+              "DocumentMoniker": "C:\\Users\\vub.ABSVUB\\Desktop\\trumenjak\\desktop_aplikacije\\Lab2\\Lab2\\Pomodoro.cs",
+              "RelativeDocumentMoniker": "Lab2\\Pomodoro.cs",
+              "ToolTip": "C:\\Users\\vub.ABSVUB\\Desktop\\trumenjak\\desktop_aplikacije\\Lab2\\Lab2\\Pomodoro.cs*",
+              "RelativeToolTip": "Lab2\\Pomodoro.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T10:39:46.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\vub.ABSVUB\\Desktop\\trumenjak\\desktop_aplikacije\\Lab2\\Lab2\\Form1.cs",
+              "RelativeDocumentMoniker": "Lab2\\Form1.cs",
+              "ToolTip": "C:\\Users\\vub.ABSVUB\\Desktop\\trumenjak\\desktop_aplikacije\\Lab2\\Lab2\\Form1.cs [Design]*",
+              "RelativeToolTip": "Lab2\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T10:37:15.813Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\vub.ABSVUB\\Desktop\\trumenjak\\desktop_aplikacije\\Lab2\\Lab2\\Form1.cs",
+              "RelativeDocumentMoniker": "Lab2\\Form1.cs",
+              "ToolTip": "C:\\Users\\vub.ABSVUB\\Desktop\\trumenjak\\desktop_aplikacije\\Lab2\\Lab2\\Form1.cs*",
+              "RelativeToolTip": "Lab2\\Form1.cs*",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAwwFIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T10:59:02.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\vub.ABSVUB\\Desktop\\trumenjak\\desktop_aplikacije\\Lab2\\Lab2\\Form1.cs",
+              "RelativeDocumentMoniker": "Lab2\\Form1.cs",
+              "ToolTip": "C:\\Users\\vub.ABSVUB\\Desktop\\trumenjak\\desktop_aplikacije\\Lab2\\Lab2\\Form1.cs [Design]",
+              "RelativeToolTip": "Lab2\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T10:36:55.929Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
